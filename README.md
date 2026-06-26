@@ -1,5 +1,7 @@
 # GCN-BEB-TICS
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20917615.svg)](https://doi.org/10.5281/zenodo.20917615)
+
 **Graph neural network surrogate for Binary-Encounter-Bethe (BEB) total ionization cross
 sections (TICS) of small molecules.**
 
@@ -13,9 +15,6 @@ This repository accompanies the paper:
 > *Data-Driven Prediction of Total Ionization Cross Sections for Small Molecules Using
 > Graph Neural Networks*, Plasma Sources Science and Technology (under review).
 
-<!-- After creating a Zenodo release, paste the DOI badge here, e.g.:
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
--->
 
 ## Contents
 
@@ -83,7 +82,9 @@ the corresponding author on reasonable request.
 ## Citation
 
 If you use this code or the models, please cite the paper above (full reference and DOI to
-be added upon publication) and this archived release (Zenodo DOI).
+be added upon publication) and this archived release:
+
+> Zenodo, https://doi.org/10.5281/zenodo.20917615
 
 ## License
 
